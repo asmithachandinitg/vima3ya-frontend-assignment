@@ -1,4 +1,4 @@
-# Frontend Assignment — Task 1 & Task 2
+# Vima3ya-frontend-assignment — Task 1 & Task 2
 
 ## 👩‍💻 Overview
 
@@ -139,25 +139,5 @@ npm run dev
 * Used **scroll-based tracking for better navigation feedback**
 * Implemented **lazy loading to improve performance**
 * Kept code **modular and reusable**
-
----
-
-# 🧾 Notes
-
-* Task 1 prioritizes user experience and structured form handling
-* Task 2 focuses on performance and 3D rendering efficiency
-* Both tasks are designed to be scalable and production-ready
-
----
-
-# ✅ Conclusion
-
-This project demonstrates:
-
-* Strong React fundamentals
-* Clean component architecture
-* Efficient state and validation handling
-* Performance optimization techniques
-* Ability to integrate external libraries like Three.js
 
 ---
